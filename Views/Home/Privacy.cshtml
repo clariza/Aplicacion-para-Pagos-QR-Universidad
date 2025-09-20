@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Generar Reporte";
+}
+<div class="container-fluid">
+    <h1>@ViewData["Title"]</h1>
+    <div class="row align-items-center">
+        <div class="col mt-3">
+            <form method="post" action="/Reporte/GenerarReporteQr">
+                <div class="mb-3">
+                    <label for="fechaInicio" class="form-label">Fecha Inicio</label>
+                    <input type="date" id="fechaInicio" name="fechaInicio" class="form-control" placeholder="31/01/2024">
+                </div>
+                <div class="mb-3">
+                    <label for="fechaFinal" class="form-label">Fecha Final</label>
+                    <input type="date" id="fechaFinal" name="fechaFinal" class="form-control" placeholder="31/01/2024">
+                </div>
+                <button type="button" onclick="generaReporteQR()" class="btn btn-primary">Generar Reporte</button>
+            </form>
+            
+        </div>
+        
+    </div>
+   
+</div>
+
+<script>
+
+    async function generaReporteQR() {
+
+        var fecha_inicio = document.getElementById("fechaInicio").value;
+        var fecha_final = document.getElementById("fechaFinal").value;
+        
+
+        //img.src = "images/wait.gif";
+        //const { PDFDocument, rgb } = PDFLib;
+        //mensajeDiv.innerHTML = '';
+        //mensajeDiv.style = '';
+
+
+        try {
+            const response = await fetch("/Reporte/GenerarReporteQr", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ fecha_inicio: fecha_inicio, fecha_final: fecha_final }),
+            });
+
+            if (response.ok) {
+                const data = await response.json();
+
+                if (data.success) {
+                    console.log(data);
+                    const keys = Object.keys(data.lista[0]);
+                    const body = data.lista.map(objeto => keys.map(key => objeto[key]));
+                    console.log(body);
+                    setTimeout(() => {
+                        console.log('Operación completada después del retraso');
+                        const { jsPDF } = window.jspdf;
+                        const doc = new jsPDF();
+                        doc.autoTable({
+                            head: [keys],
+                            body: body,
+                        });
+                        doc.save('ejemplo.pdf');
+                    }, 2000);
+                   
+                    //// Actualizar la imagen en la página
+                    //// location.reload();
+                    //img.src = "images/QR_Generated/qr.png";
+                    //creando pdf
+                    //window.jsPDF = window.jspdf.jsPDF;
+                    //// Crear un nuevo documento PDF
+                    //var pdf = new jsPDF('p', 'mm', 'a4');
+
+                    //// Agregar una página al documento
+                    ////pdf.addPage();
+
+                    //// Obtener la URL de la imagen desde el atributo src
+                    //var imageUrl = img.src;
+
+                    //// Dibujar la imagen en la página PDF
+                    //pdf.addImage(imageUrl, 'JPEG', 10, 10, 100, 100); // Ajusta las coordenadas y dimensiones según sea necesario
+
+                    //// Guardar el documento PDF
+                    //pdf.save(cod_sol + '.pdf');
+                } else {
+                    console.error("Error al modificar la imagen:", data.message);
+                }
+
+            } else {
+                console.error("Error en la solicitud al servidor:", response.statusText);
+                window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+            }
+
+
+
+        } catch (error) {
+            console.error("Error al modificar la imagen:", error);
+            window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+        }
+    }
+</script>
+
+

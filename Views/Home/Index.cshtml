@@ -1,0 +1,311 @@
+﻿@{
+    ViewData["Title"] = "Formulario Solicitud Pagos QR Produccion";
+}
+<div class="container">
+    <div class="text-center mb-5 pb-2">
+        <h1 class="display-4">@ViewData["Title"]</h1>
+        @*<p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>*@
+    </div>
+
+    <div class="row mt-5">
+         
+        <div class="col-md-2">
+
+        </div>
+        <div class="col-md-8">
+            
+            <div class="row">
+                <div class="col-md-2"></div>
+                <div class="col-md-6 col-sm-6 pl-5">
+                    <label class="control-label col-md-4" for="txtName">Cod. Solicitud:</label>
+                    <input type="text" id="codSol" class="form-control col-md-8" name="codigo_solicitud" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <button type="button" onclick="modifyImage()" class="mt-4 btn btn-info btn-flat" style="background-color:#0073b7 !important;color:#fff;">Generar QR</button>
+                </div>
+            </div>
+           
+            <div class="row">
+                 <div class="col-md-2"></div>
+                <div class="col-md-offset-2 col-md-8">
+                    <div class="container mt-2">
+
+                        <div class="jumbotron jumbotron-fluid" style="background-color: #eeeeee;border-radius: 6px;margin-top:50px;padding-top:48px;padding-bottom:48px;">
+                            <center>
+                                <img id="selectedImage" src="images/qr_default.png" height="300" />
+                            </center>
+
+                            @*</div>*@
+
+                        </div>
+                    </div>
+                 </div>
+ 
+               
+
+             </div>
+            
+            <div class="row align-items-center">
+                <div class="col-4"></div>
+                <div class="col-2" style="display:inline-block;">
+                    <form method="post" action="/Home/ValidarPago">
+
+                        <button type="button" id="buttonValidar" onclick="enviarDatosFormulario1()" class="mt-4 btn btn-info btn-flat" style="background-color:#0073b7 !important;color:#fff;margin-left:5%;">Validar Pago</button>
+                    </form>
+                    
+                </div>
+                <div class="col-2">
+                    <form method="post" action="/Home/AnularPago">
+                       
+                        <button type="button" id="buttonAnular" onclick="enviarDatosAnulacionQR()" class="mt-4 btn btn-info btn-flat" style="background-color:#0073b7 !important;color:#fff;">Anular QR</button>
+                    </form>
+                    </div>
+               
+
+            </div>
+            
+            <div class="row">
+               
+                <div id="mensajeDiv">
+                </div>
+            </div>
+
+           
+            
+            
+           </div>
+        </div>
+        <div class="col-md-2">
+           @* <img id="sourceImage" src="images/QR_Generated/qr.png" alt="Imagen de ejemplo">*@
+        </div>
+
+
+    </div>
+
+</div>
+
+<script>
+    
+    async function modifyImage() {
+       
+        var img = document.getElementById("selectedImage");
+        var imageDataUrl = getBase64Image(img);
+        //var imageBase64 = getBase64Image2(img);
+        var cod_sol = document.getElementById("codSol").value;
+        var mensajeDiv = document.getElementById("mensajeDiv");
+
+        img.src = "images/wait.gif";
+        //const { PDFDocument, rgb } = PDFLib;
+        mensajeDiv.innerHTML='';
+        mensajeDiv.style = '';
+        mensajeDiv.classList = [];
+        
+
+        try {
+            const response = await fetch("/Home/GenerarQR", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ cod_sol: cod_sol, imageDataUrl: imageDataUrl }),
+            });
+
+            if (response.ok) {
+                const data = await response.json();
+
+                if (data.success) {
+                    console.log(data);
+                    console.log("Imagen modificada con éxito");
+                    // Actualizar la imagen en la página
+                   // location.reload();
+                   // base64toImage(data.img64);
+                    img.src = "images/QR_Generated/qr.png";
+                    //creando pdf
+                    window.jsPDF = window.jspdf.jsPDF;
+                    // Crear un nuevo documento PDF
+                    var pdf = new jsPDF('p', 'mm', 'a4');
+
+                    // Agregar una página al documento
+                    //pdf.addPage();
+
+                    // Obtener la URL de la imagen desde el atributo src
+                    var imageUrl = img.src;
+
+                    // Dibujar la imagen en la página PDF
+                    pdf.addImage(imageUrl, 'JPEG', 10, 10, 100, 100); // Ajusta las coordenadas y dimensiones según sea necesario
+
+                    // Guardar el documento PDF
+                    pdf.save(cod_sol+'.pdf');
+                } else {
+                    img.src = "images/qr_default.png";
+                    console.error("Error al modificar la imagen:", data.message);
+                }
+
+            } else {
+               
+                img.src = "images/qr_default.png";
+                console.error("Error en la solicitud al servidor:", response.statusText);
+                window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+            }
+           
+
+            
+        } catch (error) {
+            console.error("Error al modificar la imagen:", error);
+            window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+        }
+    }
+    function getBase64Image2(img) {
+        var canvas = document.createElement('canvas');
+        canvas.width = img.width;
+        canvas.height = img.height;
+
+        var ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+
+        return canvas.toDataURL('image/png').split(',')[1];
+    }
+    async function enviarDatosFormulario1() {
+     
+        var img = document.getElementById("selectedImage");
+        img.src = "images/qr_default.png";
+        var cod_sol = document.getElementById("codSol").value;
+        var mensajeDiv = document.getElementById("mensajeDiv");
+        var botonValida = document.getElementById("buttonValidar");
+        botonValida.textContent = "Validando...";
+
+        mensajeDiv.innerHTML = '';
+        mensajeDiv.style = '';
+        mensajeDiv.classList = [];
+
+        fetch("/Home/ValidarPago", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ cod_sol: cod_sol })
+        }).then(response => response.json())
+            .then(data => {
+                
+                console.log(data);
+                // Manejar la respuesta del servidor si es necesario
+                if (data.success) {
+                    botonValida.textContent = "Validar Pago";
+                    var mensajeParrafo = document.createElement("p");
+                    mensajeParrafo.textContent = "El pago ha sido realizado con exito";
+
+                    // Agrega el párrafo al div
+                    mensajeDiv.appendChild(mensajeParrafo);
+                    mensajeDiv.classList.add("alert", "alert-success","mt-3");
+                  //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+                } else {
+                    botonValida.textContent = "Validar Pago";
+                    var mensajeParrafo = document.createElement("p");
+                    mensajeParrafo.textContent = "Ha ocurrido un error durante el proceso de pago";
+
+                    // Agrega el párrafo al div
+                    mensajeDiv.appendChild(mensajeParrafo);
+                    mensajeDiv.classList.add("alert", "alert-danger", "mt-3");
+                 //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+                    // Manejar algún escenario de error si es necesario
+                }
+            })
+            .catch(error => {
+                botonValida.textContent = "Validar Pago";
+                var mensajeParrafo = document.createElement("p");
+                mensajeParrafo.textContent = "Ha ocurrido un error durante el proceso de pago";
+
+                // Agrega el párrafo al div
+                mensajeDiv.appendChild(mensajeParrafo);
+                mensajeDiv.classList.add("alert", "alert-danger", "mt-3");
+                // Manejar errores si es necesario
+                console.error('Error:', error);
+              //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+            });
+    }
+
+    function getBase64Image(img) {
+        var canvas = document.createElement("canvas");
+        canvas.width = img.width;
+        canvas.height = img.height;
+
+        var ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0);
+
+        var dataURL = canvas.toDataURL("image/png");
+
+        return dataURL.replace(/^data:image\/(png|jpg);base64,/, "");
+    }
+
+    async function enviarDatosAnulacionQR() {
+        var cod_sol = document.getElementById("codSol").value;
+        var mensajeDiv = document.getElementById("mensajeDiv");
+        var botonAnula = document.getElementById("buttonAnular");
+        mensajeDiv.innerHTML = '';
+        mensajeDiv.style = '';
+        mensajeDiv.classList = [];
+        botonAnula.textContent = "Anulando...";
+
+        fetch("/Home/AnularPago", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ cod_sol: cod_sol })
+        }).then(response => response.json())
+            .then(data => {
+
+                console.log(data);
+                // Manejar la respuesta del servidor si es necesario
+                if (data.success) {
+                    botonAnula.textContent = "Anular Pago";
+                    var mensajeParrafo = document.createElement("p");
+                    mensajeParrafo.textContent = "El QR ha sido anulado con exito";
+
+                    // Agrega el párrafo al div
+                    mensajeDiv.appendChild(mensajeParrafo);
+                    mensajeDiv.classList.add("alert", "alert-success", "mt-3");
+                    //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+                } else {
+                    botonAnula.textContent = "Anular Pago";
+                    var mensajeParrafo = document.createElement("p");
+                    mensajeParrafo.textContent = "Ha ocurrido un error durante la anulacion del QR";
+
+                    // Agrega el párrafo al div
+                    mensajeDiv.appendChild(mensajeParrafo);
+                    mensajeDiv.classList.add("alert", "alert-danger", "mt-3");
+                    //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+                    // Manejar algún escenario de error si es necesario
+                }
+            })
+            .catch(error => {
+                botonAnula.textContent = "Anular Pago";
+                var mensajeParrafo = document.createElement("p");
+                mensajeParrafo.textContent = "Ha ocurrido un error durante la Anulacion del QR";
+
+                // Agrega el párrafo al div
+                mensajeDiv.appendChild(mensajeParrafo);
+                mensajeDiv.classList.add("alert", "alert-danger", "mt-3");
+                // Manejar errores si es necesario
+                console.error('Error:', error);
+                //  window.location.href = '@Url.Action("MostrarMensaje", "Home")';
+            });
+    }
+
+    function base64toImage(base64Text) {
+        // Obtener una referencia al elemento de la imagen
+        var imgElement = document.getElementById("selectedImage");
+
+        // Crear un nuevo objeto Image en JavaScript
+        var img = new Image();
+
+        // Configurar un manejador de eventos para la carga de la imagen
+        img.onload = function () {
+            // Asignar la imagen cargada al elemento de la interfaz
+            imgElement.src = img.src;
+        };
+
+        // Establecer la fuente de la imagen como datos base64
+        img.src = "data:image/png;base64," + base64Text;
+    }
+</script>

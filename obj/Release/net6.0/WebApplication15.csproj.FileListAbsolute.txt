@@ -1,0 +1,192 @@
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\appsettings.json
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.staticwebassets.runtime.json
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.exe
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.deps.json
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.runtimeconfig.json
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\WebApplication15.pdb
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\Grpc.Core.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\Grpc.Core.Api.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.Charting.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.Quality.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.Snippets.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.System.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.WPFonts.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\PdfSharp.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.Data.Odbc.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.IO.Packaging.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\System.Text.Encoding.CodePages.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\de\PdfSharp.Charting.resources.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\de\PdfSharp.resources.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\linux-arm64\native\libgrpc_csharp_ext.arm64.so
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\linux-x64\native\libgrpc_csharp_ext.x64.so
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\osx-x64\native\libgrpc_csharp_ext.x64.dylib
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\win-x64\native\grpc_csharp_ext.x64.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\win-x86\native\grpc_csharp_ext.x86.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\freebsd\lib\net6.0\System.Data.Odbc.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\linux\lib\net6.0\System.Data.Odbc.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\osx\lib\net6.0\System.Data.Odbc.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.Odbc.dll
+C:\Users\Cpd179\source\repos\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.AssemblyReference.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfoInputs.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfo.cs
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CoreCompileInputs.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cs
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.WebApplication15.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.build.WebApplication15.props
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.WebApplication15.props
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.WebApplication15.props
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\scopedcss\bundle\WebApplication15.styles.css
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\scopedcss\projectbundle\WebApplication15.bundle.scp.css
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CopyComplete
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.dll
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\refint\WebApplication15.dll
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.pdb
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\WebApplication15.genruntimeconfig.cache
+C:\Users\Cpd179\source\repos\WebApplication15\obj\Release\net6.0\ref\WebApplication15.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\appsettings.Development.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\appsettings.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.staticwebassets.runtime.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.exe
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.deps.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.runtimeconfig.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\WebApplication15.pdb
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.Framework.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\Grpc.Core.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\Grpc.Core.Api.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.Net.Http.Formatting.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.Web.Http.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.Charting.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.Quality.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.Snippets.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.System.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.WPFonts.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\PdfSharp.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.Data.Odbc.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.Drawing.Common.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.IO.Packaging.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\System.Text.Encoding.CodePages.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\de\PdfSharp.Charting.resources.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\de\PdfSharp.resources.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\linux-arm64\native\libgrpc_csharp_ext.arm64.so
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\linux-x64\native\libgrpc_csharp_ext.x64.so
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\osx-x64\native\libgrpc_csharp_ext.x64.dylib
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\win-x64\native\grpc_csharp_ext.x64.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\win-x86\native\grpc_csharp_ext.x86.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\freebsd\lib\net6.0\System.Data.Odbc.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\linux\lib\net6.0\System.Data.Odbc.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\osx\lib\net6.0\System.Data.Odbc.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.Odbc.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.AssemblyReference.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.GeneratedMSBuildEditorConfig.editorconfig
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfoInputs.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfo.cs
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CoreCompileInputs.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.MvcApplicationPartsAssemblyInfo.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cs
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets.build.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets.development.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.WebApplication15.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.build.WebApplication15.props
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.WebApplication15.props
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.WebApplication15.props
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\staticwebassets.pack.json
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\scopedcss\bundle\WebApplication15.styles.css
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\scopedcss\projectbundle\WebApplication15.bundle.scp.css
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CopyComplete
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\refint\WebApplication15.dll
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.pdb
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\WebApplication15.genruntimeconfig.cache
+E:\Downloads\WebApplication15 (1)\WebApplication15\obj\Release\net6.0\ref\WebApplication15.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\appsettings.Development.json
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\appsettings.json
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.staticwebassets.runtime.json
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.exe
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.deps.json
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.runtimeconfig.json
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\WebApplication15.pdb
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\DocumentFormat.OpenXml.Framework.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\Grpc.Core.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\Grpc.Core.Api.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.Net.Http.Formatting.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.Web.Http.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.Charting.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.Quality.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.Snippets.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.System.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.WPFonts.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\PdfSharp.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.Data.Odbc.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.Drawing.Common.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.IO.Packaging.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\System.Text.Encoding.CodePages.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\de\PdfSharp.Charting.resources.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\de\PdfSharp.resources.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\linux-arm64\native\libgrpc_csharp_ext.arm64.so
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\linux-x64\native\libgrpc_csharp_ext.x64.so
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\osx-x64\native\libgrpc_csharp_ext.x64.dylib
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\win-x64\native\grpc_csharp_ext.x64.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\win-x86\native\grpc_csharp_ext.x86.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\freebsd\lib\net6.0\System.Data.Odbc.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\linux\lib\net6.0\System.Data.Odbc.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\osx\lib\net6.0\System.Data.Odbc.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Data.Odbc.dll
+E:\Descargas\WebApplication15\WebApplication15\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.AssemblyReference.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.GeneratedMSBuildEditorConfig.editorconfig
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfoInputs.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.AssemblyInfo.cs
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CoreCompileInputs.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.MvcApplicationPartsAssemblyInfo.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.RazorAssemblyInfo.cs
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.WebApplication15.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.build.WebApplication15.props
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.WebApplication15.props
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.WebApplication15.props
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets.pack.json
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets.build.json
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\staticwebassets.development.json
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\scopedcss\bundle\WebApplication15.styles.css
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\scopedcss\projectbundle\WebApplication15.bundle.scp.css
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.csproj.CopyComplete
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.dll
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\refint\WebApplication15.dll
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.pdb
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\WebApplication15.genruntimeconfig.cache
+E:\Descargas\WebApplication15\WebApplication15\obj\Release\net6.0\ref\WebApplication15.dll
